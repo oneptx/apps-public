@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  var STORAGE_KEY = "levita.legal.lang";
+  var STORAGE_KEY = "tavela.legal.lang";
   var DEFAULT = "en";
 
   var supported = [
